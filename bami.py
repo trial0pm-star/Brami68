@@ -17,9 +17,9 @@ import io
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 # Bot Configuration
-BOT_TOKEN = "8786857903:AAFlluwKTJUGzDvJgOju5XdDmVTgoknnabM"
-ADMIN_ID = 8656751379
-CHANNEL_ID = -1005625864673
+BOT_TOKEN = "9232007167:AAElReBrrdDLRg7upwk_OImmjhz6hFhuGj4"
+ADMIN_ID = 1689205335
+CHANNEL_ID = -1005667567074
 
 # Store user Firebase configurations
 user_firebase_config = None
